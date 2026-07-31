@@ -1,0 +1,18 @@
+sources:
+  - id: anthropic_building_effective_agents
+    title: "Building effective agents"
+    org: "Anthropic"
+    url: "https://www.anthropic.com/engineering/building-effective-agents"
+    topics: ["agents", "workflows", "orchestration"]
+
+  - id: chip_huyen_agents
+    title: "Agents"
+    org: "Chip Huyen"
+    url: "https://huyenchip.com/2025/01/07/agents.html"
+    topics: ["agents", "tools", "planning", "evaluation"]
+
+  - id: lilian_weng_llm_agents
+    title: "LLM Powered Autonomous Agents"
+    org: "Lilian Weng"
+    url: "https://lilianweng.github.io/posts/2023-06-23-agent/"
+    topics: ["agents", "planning", "memory", "tools"]
